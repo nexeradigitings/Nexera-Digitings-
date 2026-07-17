@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexEra Digiting — Advanced AI Marketing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="grain"></div>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#top" class="logo">
+      <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+        <rect x="4" y="4" width="40" height="40" rx="10" stroke="url(#gradLogo)" stroke-width="2"/>
+        <path d="M12 30 L19 22 L25 27 L36 14" stroke="url(#gradLogo)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="logo-line"/>
+        <circle cx="36" cy="14" r="2.4" fill="#00D9FF"/>
+        <defs>
+          <linearGradient id="gradLogo" x1="0" y1="0" x2="48" y2="48">
+            <stop offset="0" stop-color="#2E8BFF"/>
+            <stop offset="1" stop-color="#00D9FF"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span>Nex<span class="dot">.</span>Era <b>Digiting</b></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-nav">Start a Project</a>
+    <button class="burger" id="burger" aria-label="menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#results">Results</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact" class="btn">Start a Project</a>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="top">
+  <canvas id="fieldCanvas"></canvas>
+  <div class="hero-inner">
+    <div class="eyebrow reveal"><span class="pulse-dot"></span> AI-Driven Growth Marketing</div>
+    <h1 class="reveal">
+      We engineer <span class="grad-text">demand</span>,<br>
+      not just <span class="outline-text">campaigns.</span>
+    </h1>
+    <p class="hero-sub reveal">NexEra Digiting fuses performance marketing with applied AI to help ambitious
+      businesses grow faster, spend smarter, and rank higher — with a strategy team obsessed with results.</p>
+    <div class="hero-cta reveal">
+      <a href="#contact" class="btn btn-primary">Get a Free Growth Audit</a>
+      <a href="#services" class="btn btn-ghost">Explore Services</a>
+    </div>
+
+    <div class="hero-graph reveal">
+      <svg viewBox="0 0 600 160" class="graph-svg">
+        <polyline id="graphLine" points="0,140 80,120 160,128 240,90 320,100 400,55 480,64 560,20" fill="none" stroke="url(#gradGraph)" stroke-width="3"/>
+        <defs>
+          <linearGradient id="gradGraph" x1="0" y1="0" x2="600" y2="0">
+            <stop offset="0" stop-color="#2E8BFF"/>
+            <stop offset="1" stop-color="#00D9FF"/>
+          </linearGradient>
+        </defs>
+        <circle r="5" fill="#00D9FF" id="graphDot"/>
+      </svg>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat reveal"><span class="stat-num" data-target="340">0</span><span class="stat-suffix">%</span><p>Avg. Traffic Growth</p></div>
+      <div class="stat reveal"><span class="stat-num" data-target="12">0</span><span class="stat-suffix">M+</span><p>Ad Spend Managed</p></div>
+      <div class="stat reveal"><span class="stat-num" data-target="250">0</span><span class="stat-suffix">+</span><p>Brands Scaled</p></div>
+      <div class="stat reveal"><span class="stat-num" data-target="98">0</span><span class="stat-suffix">%</span><p>Client Retention</p></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span></span>Scroll</div>
+</header>
+
+<!-- ===== MARQUEE ===== -->
+<section class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-group">
+      <span>SEO</span><span>•</span><span>Paid Media</span><span>•</span><span>Web Development</span><span>•</span>
+      <span>Marketing Automation</span><span>•</span><span>Social Growth</span><span>•</span><span>Brand Strategy</span><span>•</span>
+      <span>SEO</span><span>•</span><span>Paid Media</span><span>•</span><span>Web Development</span><span>•</span>
+      <span>Marketing Automation</span><span>•</span><span>Social Growth</span><span>•</span><span>Brand Strategy</span><span>•</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="section-head reveal">
+    <span class="eyebrow">What We Do</span>
+    <h2>Every growth lever, under one roof.</h2>
+    <p>From first click to closed deal — our team and AI stack work the full funnel.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="card-glow"></div>
+      <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+      <h3>SEO &amp; Organic Growth</h3>
+      <p>Technical audits, content engineering, and link authority that compound your rankings month over month.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="card-glow"></div>
+      <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V9M12 19V4M20 19v-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+      <h3>Performance Ads</h3>
+      <p>Google, Meta &amp; TikTok media buying tuned by predictive AI bidding to cut cost-per-acquisition.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="card-glow"></div>
+      <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v12H8l-4 4V4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+      <h3>Website Development</h3>
+      <p>Conversion-first websites and landing pages, built fast, scored 90+ on Core Web Vitals.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="card-glow"></div>
+      <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="14" y="3" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="3" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/><rect x="14" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/></svg></div>
+      <h3>Social Media Growth</h3>
+      <p>Content systems and community management that turn followers into a real pipeline.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="card-glow"></div>
+      <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+      <h3>Marketing Automation</h3>
+      <p>AI-scored lead flows, email &amp; CRM sequences that nurture prospects while you sleep.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="card-glow"></div>
+      <div class="s-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.8L21 9.6l-4.6 4.3L17.6 21 12 17.6 6.4 21l1.2-7.1L3 9.6l6.4-.8L12 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+      <h3>Brand &amp; Creative</h3>
+      <p>Identity systems, visual language, and messaging that make your brand impossible to ignore.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="process" id="process">
+  <div class="section-head reveal">
+    <span class="eyebrow">How We Work</span>
+    <h2>A pipeline, not a pitch deck.</h2>
+  </div>
+  <div class="process-line reveal">
+    <div class="p-step">
+      <span class="p-num">01</span>
+      <h4>Discover</h4>
+      <p>Deep audit of your funnel, competitors and data to find the fastest path to growth.</p>
+    </div>
+    <div class="p-step">
+      <span class="p-num">02</span>
+      <h4>Strategize</h4>
+      <p>A channel plan built around your margins, backed by our AI forecasting models.</p>
+    </div>
+    <div class="p-step">
+      <span class="p-num">03</span>
+      <h4>Launch</h4>
+      <p>Campaigns, creative and pages go live — tracked from day one, no black boxes.</p>
+    </div>
+    <div class="p-step">
+      <span class="p-num">04</span>
+      <h4>Scale</h4>
+      <p>Weekly optimization sprints double down on what's working and cut what isn't.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RESULTS / CTA BANNER ===== -->
+<section class="cta-banner reveal" id="results">
+  <h2>Ready to turn spend into <span class="grad-text">pipeline?</span></h2>
+  <p>Book a free 30-minute growth audit — no deck, no pressure, just numbers.</p>
+  <a href="#contact" class="btn btn-primary btn-lg">Claim Your Free Audit</a>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="reviews" id="reviews">
+  <div class="section-head reveal">
+    <span class="eyebrow">Client Voices</span>
+    <h2>Growth people talk about.</h2>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"NexEra rebuilt our funnel in six weeks. Our cost-per-lead dropped by more than half and it's stayed there."</p>
+      <div class="reviewer"><div class="avatar">AM</div><div><strong>Aisha Malik</strong><span>Founder, Loomcraft Home</span></div></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"The team feels like an in-house department. Reporting is honest, and the SEO gains were visible within a quarter."</p>
+      <div class="reviewer"><div class="avatar">DR</div><div><strong>Daniel Reyes</strong><span>CEO, Northfield Supply Co.</span></div></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"We tripled qualified demo bookings after switching our ad management to NexEra. Best agency decision we've made."</p>
+      <div class="reviewer"><div class="avatar">SK</div><div><strong>Sara Kim</strong><span>Head of Growth, Verdant SaaS</span></div></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"Sharp strategists, fast execution. The new site alone lifted our conversion rate by 40% in the first month."</p>
+      <div class="reviewer"><div class="avatar">TO</div><div><strong>Tunde Okafor</strong><span>Director, Alpine Fitness Group</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT / FOOTER ===== -->
+<section class="contact" id="contact">
+  <div class="contact-box reveal">
+    <h2>Let's build your next growth chapter.</h2>
+    <p>Tell us about your business — we'll reply within one business day with next steps.</p>
+    <form class="contact-form" onsubmit="return false;">
+      <div class="form-row">
+        <input type="text" placeholder="Full name" required>
+        <input type="email" placeholder="Work email" required>
+      </div>
+      <input type="text" placeholder="Company / website">
+      <textarea rows="3" placeholder="What are you looking to grow?"></textarea>
+      <button class="btn btn-primary" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#top" class="logo small">
+      <span>Nex<span class="dot">.</span>Era <b>Digiting</b></span>
+    </a>
+    <p>Advanced AI Marketing — helping businesses grow, one channel at a time.</p>
+    <p class="copyright">© 2026 NexEra Digiting. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
